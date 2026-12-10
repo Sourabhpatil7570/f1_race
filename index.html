@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>F1 Racer</title>
+<link rel="stylesheet" href="styles.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.165.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.165.0/examples/jsm/"}}</script>
+</head>
+<body>
+<div id="menu">
+  <div class="mwrap" id="trackstep">
+    <h1>F1 <span>Racer</span></h1>
+    <div class="modebar"><button id="champBtn" class="champ">&#127942; Championship</button><span>or pick a circuit for a quick race, race weekend or time trial</span></div>
+    <div id="tracklist"></div>
+  </div>
+  <div class="mwrap" id="setupstep" style="display:none"></div>
+  <div class="mwrap" id="seasonstep" style="display:none"></div>
+</div>
+<div id="hud">
+  <div id="topbar">
+    <div>LAP <b><span id="lap">1</span>/<span id="laps">3</span></b></div>
+    <div>POS <b id="position">P4</b></div>
+    <div>TIME <b id="time">0:00.000</b></div>
+    <div>BEST <b id="best">--</b></div>
+    <div>TYRES <b id="tyres">100%</b></div>
+    <div id="wx"></div>
+  </div>
+  <div id="flag"></div>
+  <div id="tower"></div>
+  <div id="lights"><i></i><i></i><i></i><i></i><i></i></div>
+  <canvas id="minimap" width="600" height="600" aria-label="Live circuit map. Press O to expand or close."></canvas><div id="maplabel">CIRCUIT MAP <span>O / Esc to close</span></div>
+  <div id="gauge">
+    <div id="gear">N</div>
+    <div><span id="speed">0</span><small> km/h</small></div>
+    <div id="rpmbar"><i id="rpm"></i></div>
+    <div id="elev">ALT 0 m</div>
+    <div id="ersrow"><small>ERS</small><div id="ersbar"><i id="ers"></i></div></div>
+  </div>
+  <div id="pitmenu"></div>
+  <div id="msg"></div>
+  <div id="wrong">WRONG WAY</div>
+  <div id="help">W/↑ throttle · S/↓ brake · A D/←→ steer · Space brake · Shift DRS (within 1 s) · E ERS · X/Z gears (manual) · C camera · O map · pit entry = tyre stop · V replay · Q recover · Esc pause · M mute · gamepad supported</div>
+</div>
+<div id="pausemenu"></div>
+<div id="session"></div>
+<script type="module" src="./js/main.js"></script>
+</body>
+</html>
